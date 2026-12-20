@@ -105,8 +105,7 @@ sources each had their own quirks (a 320 MB population file without
 geometries, a CSV with decimal commas, OSM platforms instead of
 stations), and getting all of them to work together with spopt was
 more complicated than I expected. So I used **Claude (Anthropic)** as a
-coding assistant: to write and debug code, and to explain how spopt,
-GeoPandas and marimo work, step by step.
+coding assistant: to write and debug code, and to explain how spopt, step by step.
 
 The research question, the choice of data, the method decisions (for
 example straight-line distance instead of a walking network, to keep
