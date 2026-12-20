@@ -1,0 +1,16 @@
+[project]
+name = "graz-mobility-hubs"
+version = "0.1.0"
+description = "Where should Graz put 5 new mobility hubs? A spopt MCLP tutorial."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "marimo>=0.24.2",     # notebook
+    "geopandas>=1.1.2",   # vector data
+    "osmnx>=2.1.0",       # OSM boundary and bus/tram stops
+    "spopt>=0.8.0",       # MCLP location model
+    "folium>=0.19",       # interactive map (gdf.explore)
+    "mapclassify>=2.8",   # colour classes for gdf.explore
+    "highspy>=1.11",      # HiGHS solver (pulp's bundled CBC fails on Apple Silicon)
+    "requests>=2.32",     # downloads (brings its own SSL certificates)
+]
