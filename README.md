@@ -97,3 +97,22 @@ All distances are calculated in **EPSG:32633** (UTM zone 33N, metres).
 - If the Overpass server (OpenStreetMap downloads) is busy or blocks
   you, set a mirror in section 1:
   `ox.settings.overpass_url = "https://overpass.kumi.systems/api"`.
+
+## Use of AI
+
+Building a complete, working example on my own was hard: the data
+sources each had their own quirks (a 320 MB population file without
+geometries, a CSV with decimal commas, OSM platforms instead of
+stations), and getting all of them to work together with spopt was
+more complicated than I expected. So I used **Claude (Anthropic)** as a
+coding assistant: to write and debug code, and to explain how spopt,
+GeoPandas and marimo work, step by step.
+
+The research question, the choice of data, the method decisions (for
+example straight-line distance instead of a walking network, to keep
+the example simple) and the interpretation of the results are my own.
+I ran and checked all code myself.
+
+My goal was one clear example that shows the **key idea of spopt**:
+give it where people live, possible sites and a distance, and the MCLP
+finds the few locations that reach the most people.
